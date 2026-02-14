@@ -29,20 +29,19 @@
     <div class="single-frame z-10">
       
       <!-- Baris 1: Foto kiri, tulisan kanan -->
-      <div class="photo-row">
-        <div class="photo-box">
-          <img src="/foto1.jpg" alt="First Date" class="photo-img" @error="handleImageError1">
-          <div class="photo-overlay">
-            <span>First Date</span>
-          </div>
-        </div>
-        <div class="text-box text-right">
-          <h3>First Date</h3>
-          <p>Remember our first date? The way you smiled, the nervous laughs, and how time flew by so fast. That's when I knew you were special. 💕</p>
-          <div class="date-badge">❤️ 14 February 2024 ❤️</div>
-        </div>
-      </div>
-
+<div class="photo-row">
+  <div class="photo-box">
+    <img src="/foto1.jpg" alt="Love at First Sight" class="photo-img" @error="handleImageError1">
+    <div class="photo-overlay">
+      <span>Love at First Sight</span>
+    </div>
+  </div>
+  <div class="text-box text-right">
+    <h3>Unforgettable</h3>
+    <p>Before that day, I thought I knew what love was. Then I met you, and I realized I hadn't even scratched the surface. That night, I didn't just like you—I knew I never wanted to let you go. 💘</p>
+    <div class="date-badge">❤️ My one and only ❤️</div>
+  </div>
+</div>
       <!-- Baris 2: Tulisan kiri, foto kanan -->
       <div class="photo-row reverse">
         <div class="text-box text-left">
