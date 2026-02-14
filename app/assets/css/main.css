@@ -1,0 +1,130 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scrolling untuk navigasi yang lebih halus */
+html { 
+  scroll-behavior: smooth; 
+}
+
+body {
+  font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: linear-gradient(135deg, #fef7f0, #fce7f3);
+  color: #7c2d12;
+}
+
+/* HOME TITLE */
+.title-main {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #db2777;
+  text-shadow: 0 2px 8px rgba(219, 39, 119, 0.3);
+  animation: pulseSoft 3s ease-in-out infinite;
+}
+
+@keyframes pulseSoft {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.03); opacity: 0.95; }
+}
+
+.subtitle-main {
+  font-size: 1.2rem;
+  color: #9d174d;
+  margin-bottom: 2.5rem;
+  font-weight: 400;
+}
+
+/* BUTTON */
+.btn-love {
+  background: linear-gradient(135deg, #f472b6, #fb7185);
+  color: white;
+  padding: 14px 42px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  box-shadow: 0 8px 20px rgba(244, 114, 182, 0.25);
+  transition: all 0.4s ease-in-out;
+}
+
+.btn-love:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(244, 114, 182, 0.4);
+}
+
+/* FLOATING HEARTS */
+@keyframes floatHeart {
+  from { 
+    transform: translateY(0) scale(1) rotate(0deg); 
+    opacity: 0.8; 
+  }
+  to { 
+    transform: translateY(-120vh) scale(1.2) rotate(10deg); 
+    opacity: 0; 
+  }
+}
+
+.floating-hearts span {
+  position: fixed;
+  bottom: -20px;
+  pointer-events: none;
+  animation: floatHeart linear infinite;
+  font-size: 16px;
+}
+
+/* DECOR FLOAT */
+@keyframes floatSlow {
+  0% { 
+    transform: translateY(0) rotate(0deg); 
+    opacity: 0.6; 
+  }
+  50% { 
+    opacity: 0.8; 
+  }
+  100% { 
+    transform: translateY(-120vh) rotate(5deg); 
+    opacity: 0; 
+  }
+}
+
+.decor span {
+  position: fixed;
+  bottom: -30px;
+  animation: floatSlow linear infinite;
+  pointer-events: none;
+  font-size: 12px;
+}
+
+/* MESSAGE BG */
+.message-bg {
+  background: linear-gradient(135deg, #fef2f2, #fdf4ff);
+}
+
+/* FADE */
+.fade-in {
+  animation: fade 1s ease-out;
+}
+
+@keyframes fade {
+  from { 
+    opacity: 0; 
+    transform: translateY(15px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Responsivitas untuk mobile */
+@media (max-width: 768px) {
+  .title-main {
+    font-size: 2.5rem;
+  }
+  .subtitle-main {
+    font-size: 1rem;
+  }
+  .btn-love {
+    padding: 12px 36px;
+    font-size: 1rem;
+  }
+}
